@@ -1,0 +1,10 @@
+[
+  {
+    "Constant": false,
+    "Name": "appInstance",
+    "TypeFullyQualifiedName": "UiPath.Core.Browser, UiPath.UiAutomation.Activities, Version=26.1.0.0, Culture=neutral, PublicKeyToken=null",
+    "UnresolvedTypeFullyQualifiedName": null,
+    "Expression": null,
+    "IsLiteral": false
+  }
+]
